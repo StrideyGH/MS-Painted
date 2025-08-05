@@ -1,0 +1,7 @@
+{
+	"parent": "block/template_chain",
+	"textures": {
+		"chain": "block/exposed_copper_chain",
+		"particle": "item/exposed_copper_chain"
+	}
+}

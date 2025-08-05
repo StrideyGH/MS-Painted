@@ -1,6 +1,7 @@
 {
-    "parent": "block/cross",
-    "textures": {
-        "cross": "block/iron_bars_post"
-    }
+	"ambientocclusion": false,
+	"parent": "block/template_bars_post",
+	"textures": {
+		"cross": "block/iron_bars_post"
+	}
 }

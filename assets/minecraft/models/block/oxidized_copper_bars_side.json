@@ -1,0 +1,8 @@
+{
+	"ambientocclusion": false,
+	"parent": "block/template_bars_side",
+	"textures": {
+		"edge": "block/oxidized_copper_bars",
+		"particle": "block/oxidized_copper_bars"
+	}
+}

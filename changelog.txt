@@ -1,34 +1,26 @@
 	
-	MS Painted for 1.21-25w31a (v2.42)
+	MS Painted for 1.21-25w32a (v2.43)
 	
 BLOCKS
 ---
-+ textured exposed, weathered and oxidized lightning rods
-+ textured shelves
-+ added copper grate connected textures [optifine/continuity]
-~ remodelled and retextured lightning rod and lit lightning rod
-~ tweaked lever
-- removed ambient occlusion from lightning rod
++ textured copper torch
++ textured copper lanterns
++ textured copper bars
++ textured copper chains
+~ tweaked chains
+~ tweaked iron bars
 
 ITEMS
 ---
-+ textured exposed, weathered and oxidized lightning rods
-+ textured copper horse armour
-+ textured copper golem statues
-+ textured copper tools
-+ textured copper armour
-+ textured shelves
-~ retextured lightning rod
-~ retextured iron sword
-~ tweaked iron, gold, and diamond horse armour
-~ fixed item rendering in item frames and shelves
-~ fixed shield item frame position
++ textured copper torch
++ textured waxed copper lanterns
++ textured waxed copper bars
++ textured waxed copper chains
+~ tweaked hopper minecart
 
 ENTITIES
 ---
-+ textured copper golems
-+ textured copper chests
-+ textured copper armour and horse armour
++ textured copper flame particle
 
 OTHER
 ---

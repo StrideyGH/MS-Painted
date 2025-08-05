@@ -1,0 +1,6 @@
+{
+	"ambientocclusion": false,
+	"textures": {
+    "particle": "block/oxidized_copper_bars"
+  }
+}

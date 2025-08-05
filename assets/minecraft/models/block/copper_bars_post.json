@@ -1,0 +1,8 @@
+{
+	"ambientocclusion": false,
+	"parent": "block/template_bars_post",
+	"textures": {
+		"cross": "block/copper_bars_post",
+		"particle": "block/copper_bars_post"
+	}
+}

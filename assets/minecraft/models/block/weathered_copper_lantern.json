@@ -1,0 +1,8 @@
+{
+	"parent": "block/template_lantern",
+	"textures": {
+		"lantern": "block/weathered_copper_lantern",
+		"chain": "block/weathered_copper_lantern_chain",
+		"particle": "item/weathered_copper_lantern"
+	}
+}

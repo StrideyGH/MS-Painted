@@ -1,0 +1,30 @@
+{
+	"credit": "Created by Stridey",
+	"ambientocclusion": false,
+	"textures": {
+		"chain": "#chain",
+		"particle": "#particle"
+	},
+	"elements": [
+		{
+			"from": [4, 0, 8],
+			"to": [12, 16, 8],
+			"shade": false,
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 16], "texture": "#chain"},
+				"south": {"uv": [0, 0, 8, 16], "texture": "#chain"}
+			}
+		},
+		{
+			"from": [4, 0, 8],
+			"to": [12, 16, 8],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [8, 0, 16, 16], "texture": "#chain"},
+				"south": {"uv": [8, 0, 16, 16], "texture": "#chain"}
+			}
+		}
+	]
+}
