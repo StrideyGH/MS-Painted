@@ -1,11 +1,10 @@
 {
-	"format_version": "1.21.6",
 	"credit": "Created by Stridey",
 	"parent": "block/block",
 	"ambientocclusion": false,
 	"textures": {
-		"texture": "#texture",
-		"particle": "#texture"
+		"particle": "#texture",
+		"texture": "#texture"
 	},
 	"elements": [
 		{
@@ -28,18 +27,8 @@
 				"east": {"uv": [0, 4, 2, 16], "texture": "#texture"},
 				"south": {"uv": [0, 4, 2, 16], "texture": "#texture"},
 				"west": {"uv": [0, 4, 2, 16], "texture": "#texture"},
-				"down": {"uv": [0, 4, 2, 6], "texture": "#texture", "cullface": "down"}
+				"down": {"uv": [0, 0, 0.5, 0.5], "texture": "#texture", "cullface": "down"}
 			}
 		}
-	],
-	"display": {
-		"thirdperson_righthand": {
-			"translation": [0, 2, 0.5],
-			"scale": [0.4, 0.4, 0.4]
-		},
-		"head": {
-			"rotation": [-180, 0, 0],
-			"translation": [8.5, 4, 0]
-		}
-	}
+	]
 }

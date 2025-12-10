@@ -1,1 +1,16 @@
-{"variants":{"unstable=false":{"model":"minecraft:block/tnt"},"unstable=true":{"model":"minecraft:block/tnt_unstable"}}}
+{
+  "variants": {
+    "unstable=false": [
+	  { "model": "minecraft:block/tnt" },
+      { "model": "minecraft:block/tnt", "y": 90 },
+      { "model": "minecraft:block/tnt", "y": 180 },
+      { "model": "minecraft:block/tnt", "y": 270 }
+    ],
+    "unstable=true": [
+	  { "model": "minecraft:block/tnt_unstable" },
+      { "model": "minecraft:block/tnt_unstable", "y": 90 },
+      { "model": "minecraft:block/tnt_unstable", "y": 180 },
+      { "model": "minecraft:block/tnt_unstable", "y": 270 }
+    ]
+  }
+}

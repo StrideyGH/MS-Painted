@@ -1,24 +1,22 @@
 {
 	"credit": "Created by Stridey",
 	"parent": "block/block",
+	"texture_size": [32, 32],
 	"textures": {
-		"front": "item/chest_front",
-		"particle": "#side",
-		"side": "item/chest_side",
-		"top": "item/chest_top"
+		"particle": "#texture",
+		"texture": "item/chest"
 	},
 	"elements": [
 		{
 			"from": [1, 0, 1],
 			"to": [15, 14, 15],
-			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
 			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "texture": "#front"},
-				"east": {"uv": [0, 0, 16, 16], "texture": "#side"},
-				"south": {"uv": [0, 0, 16, 16], "texture": "#side"},
-				"west": {"uv": [0, 0, 16, 16], "texture": "#side"},
-				"up": {"uv": [0, 0, 16, 16], "texture": "#top"},
-				"down": {"uv": [0, 0, 16, 16], "texture": "#top"}
+				"north": {"uv": [0, 0, 8, 8], "texture": "#texture"},
+				"east": {"uv": [8, 0, 16, 8], "texture": "#texture"},
+				"south": {"uv": [8, 0, 16, 8], "texture": "#texture"},
+				"west": {"uv": [8, 0, 16, 8], "texture": "#texture"},
+				"up": {"uv": [0, 8, 8, 16], "rotation": 180, "texture": "#texture"},
+				"down": {"uv": [8, 8, 16, 16], "rotation": 180, "texture": "#texture"}
 			}
 		}
 	]

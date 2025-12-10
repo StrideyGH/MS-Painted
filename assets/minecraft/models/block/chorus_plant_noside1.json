@@ -1,9 +1,11 @@
 {
+	"format_version": "1.21.6",
 	"credit": "Created by Stridey",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "block/chorus_stem_side",
-		"inside": "block/chorus_stem_side"
+		"1": "block/chorus_stem_side",
+		"particle": "block/chorus_plant",
+		"inside": "block/chorus_plant"
 	},
 	"elements": [
 		{
@@ -17,11 +19,11 @@
 			"from": [4, 4, 3],
 			"to": [12, 12, 4],
 			"faces": {
-				"north": {"uv": [4, 4, 12, 12], "texture": "#inside"},
-				"east": {"uv": [4, 4, 5, 5], "texture": "#inside"},
-				"west": {"uv": [4, 4, 5, 5], "texture": "#inside"},
-				"up": {"uv": [4, 4, 5, 5], "texture": "#inside"},
-				"down": {"uv": [4, 4, 5, 5], "texture": "#inside"}
+				"north": {"uv": [4, 4, 12, 12], "texture": "#1"},
+				"east": {"uv": [0, 0, 1, 1], "texture": "#inside"},
+				"west": {"uv": [0, 0, 1, 1], "texture": "#inside"},
+				"up": {"uv": [0, 0, 1, 1], "texture": "#inside"},
+				"down": {"uv": [0, 0, 1, 1], "texture": "#inside"}
 			}
 		}
 	]

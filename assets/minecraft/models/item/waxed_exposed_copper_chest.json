@@ -1,9 +1,6 @@
 {
-	"parent": "item/copper_chest",
+	"parent": "item/chest",
 	"textures": {
-		"top": "item/waxed_exposed_chiseled_copper",
-		"front": "item/waxed_exposed_copper_chest_front",
-		"side": "item/waxed_exposed_copper_chest_side",
-		"bottom": "item/waxed_exposed_copper"
+		"texture": "item/waxed_exposed_copper_chest"
 	}
 }

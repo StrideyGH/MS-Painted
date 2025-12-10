@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:item/generated_tinted",
-  "textures": {
-    "layer0": "minecraft:item/leather_horse_armor"
-  }
+    "parent": "item/generated_layers",
+    "textures": {
+        "layer0": "item/leather_horse_armor_overlay",
+        "layer1": "item/leather_horse_armor"
+    }
 }

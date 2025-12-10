@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "minecraft:block/brown_terracotta"
+            },
+            {
+                "model": "minecraft:block/brown_terracotta_mirrored"
+            }
+        ]
+    }
+}

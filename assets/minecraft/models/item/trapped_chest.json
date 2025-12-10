@@ -1,7 +1,6 @@
 {
-	"credit": "Created by Stridey",
 	"parent": "item/chest",
 	"textures": {
-		"front": "item/trapped_chest_front"
+		"texture": "item/trapped_chest"
 	}
 }

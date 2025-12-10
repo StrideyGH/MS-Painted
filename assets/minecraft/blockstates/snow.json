@@ -1,28 +1,36 @@
 {
   "variants": {
-    "layers=1": {
-      "model": "minecraft:block/snow_height2"
-    },
-    "layers=2": {
-      "model": "minecraft:block/snow_height4"
-    },
-    "layers=3": {
-      "model": "minecraft:block/snow_height6"
-    },
-    "layers=4": {
-      "model": "minecraft:block/snow_height8"
-    },
-    "layers=5": {
-      "model": "minecraft:block/snow_height10"
-    },
-    "layers=6": {
-      "model": "minecraft:block/snow_height12"
-    },
-    "layers=7": {
-      "model": "minecraft:block/snow_height14"
-    },
-    "layers=8": {
-      "model": "minecraft:block/snow_height16"
-    }
+    "layers=1": [
+		{ "model": "minecraft:block/snow_height2" },
+		{ "model": "minecraft:block/snow_height2", "y": 180 }
+	],
+    "layers=2": [
+		{ "model": "minecraft:block/snow_height4" },
+		{ "model": "minecraft:block/snow_height4", "y": 180 }
+	],
+    "layers=3": [
+		{ "model": "minecraft:block/snow_height6" },
+		{ "model": "minecraft:block/snow_height6", "y": 180 }
+	],
+    "layers=4": [
+		{ "model": "minecraft:block/snow_height8" },
+		{ "model": "minecraft:block/snow_height8", "y": 180 }
+	],
+    "layers=5": [
+		{ "model": "minecraft:block/snow_height10" },
+		{ "model": "minecraft:block/snow_height10", "y": 180 }
+	],
+    "layers=6": [
+		{ "model": "minecraft:block/snow_height12" },
+		{ "model": "minecraft:block/snow_height12", "y": 180 }
+	],
+    "layers=7": [
+		{ "model": "minecraft:block/snow_height14" },
+		{ "model": "minecraft:block/snow_height14", "y": 180 }
+	],
+    "layers=8": [
+		{ "model": "minecraft:block/snow_height16" },
+		{ "model": "minecraft:block/snow_height16", "y": 180 }
+	]
   }
 }

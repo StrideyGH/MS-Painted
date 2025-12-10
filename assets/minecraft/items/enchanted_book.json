@@ -1126,6 +1126,69 @@
         "predicate": "stored_enchantments",
         "value": [
           {
+            "enchantments": "minecraft:lunge",
+            "levels": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ],
+        "on_true": {
+          "type": "model",
+          "model": "minecraft:item/enchanted_book/lunge"
+        },
+        "on_false": {
+          "type": "minecraft:empty"
+        }
+      },
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "stored_enchantments",
+        "value": [
+          {
+            "enchantments": "minecraft:lunge",
+            "levels": {
+              "min": 2,
+              "max": 2
+            }
+          }
+        ],
+        "on_true": {
+          "type": "model",
+          "model": "minecraft:item/enchanted_book/lunge_2"
+        },
+        "on_false": {
+          "type": "minecraft:empty"
+        }
+      },
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "stored_enchantments",
+        "value": [
+          {
+            "enchantments": "minecraft:lunge",
+            "levels": {
+              "min": 3,
+              "max": 3
+            }
+          }
+        ],
+        "on_true": {
+          "type": "model",
+          "model": "minecraft:item/enchanted_book/lunge_3"
+        },
+        "on_false": {
+          "type": "minecraft:empty"
+        }
+      },
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "stored_enchantments",
+        "value": [
+          {
             "enchantments": "minecraft:lure",
             "levels": {
               "min": 1,

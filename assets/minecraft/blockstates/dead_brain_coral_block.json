@@ -1,0 +1,22 @@
+{
+	"variants": {
+		"": [
+			{ "model": "block/dead_brain_coral_block" },
+			{ "model": "block/dead_brain_coral_block", "x": 90 },
+			{ "model": "block/dead_brain_coral_block", "x": 180 },
+			{ "model": "block/dead_brain_coral_block", "x": 270 },
+			{ "model": "block/dead_brain_coral_block", "y": 90 },
+			{ "model": "block/dead_brain_coral_block", "y": 90, "x": 90 },
+			{ "model": "block/dead_brain_coral_block", "y": 90, "x": 180 },
+			{ "model": "block/dead_brain_coral_block", "y": 90, "x": 270 },
+			{ "model": "block/dead_brain_coral_block", "y": 180 },
+			{ "model": "block/dead_brain_coral_block", "y": 180, "x": 90 },
+			{ "model": "block/dead_brain_coral_block", "y": 180, "x": 180 },
+			{ "model": "block/dead_brain_coral_block", "y": 180, "x": 270 },
+			{ "model": "block/dead_brain_coral_block", "y": 270 },
+			{ "model": "block/dead_brain_coral_block", "y": 270, "x": 90 },
+			{ "model": "block/dead_brain_coral_block", "y": 270, "x": 180 },
+			{ "model": "block/dead_brain_coral_block", "y": 270, "x": 270 }
+		]
+	}
+}

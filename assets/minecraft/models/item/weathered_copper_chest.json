@@ -1,9 +1,6 @@
 {
-	"parent": "item/copper_chest",
+	"parent": "item/chest",
 	"textures": {
-		"top": "block/weathered_chiseled_copper",
-		"front": "item/weathered_copper_chest_front",
-		"side": "item/weathered_copper_chest_side",
-		"bottom": "block/weathered_copper"
+		"texture": "item/weathered_copper_chest"
 	}
 }

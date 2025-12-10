@@ -1,0 +1,8 @@
+{
+	"credit": "Created by Stridey",
+	"parent": "block/chorus_flower_dead",
+	"textures": {
+		"cross": "block/chorus_flower_cross",
+		"cross_emissive": "block/nothing"
+	}
+}

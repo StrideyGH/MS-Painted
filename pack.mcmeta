@@ -2,8 +2,8 @@
   "pack": {
     "pack_format": 34,
     "min_format": 34,
-    "max_format": 65,
-	"supported_formats": [34,65],
+    "max_format": 75,
+	"supported_formats": [34,75],
     "description": "\u00a7eMS Painted\n\u00a77By Stridey"
   },
 	"overlays": {
@@ -15,9 +15,9 @@
 				"directory": "overlay_55"
 			},
 			{
-				"formats": {"min_inclusive": 63, "max_inclusive": 65},
+				"formats": {"min_inclusive": 63, "max_inclusive": 68},
 				"min_format": 63,
-				"max_format": 65,
+				"max_format": 68,
 				"directory": "enchantedgames"
 			},
 			{
@@ -25,6 +25,12 @@
 				"min_format": 34,
 				"max_format": 46,
 				"directory": "1.21-1.21.4"
+			},
+			{
+				"formats": {"min_inclusive": 34, "max_inclusive": 69},
+				"min_format": 34,
+				"max_format": 69,
+				"directory": "1.21-1.21.10"
 			}
 		]
 	}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld_shovel",
+  "textures": {
+    "layer0": "minecraft:item/weathered_copper_shovel"
+  }
+}

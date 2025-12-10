@@ -1,26 +1,53 @@
 	
-	MS Painted for 1.21-25w32a (v2.43)
+	MS Painted for 1.21-1.21.11 (v2.45)
 	
 BLOCKS
 ---
-+ textured copper torch
-+ textured copper lanterns
-+ textured copper bars
-+ textured copper chains
-~ tweaked chains
-~ tweaked iron bars
++ added random rotation to snow layers
++ added random rotation to tnt
+~ retextured all terracottas
+~ remodelled sea grass to cross model
+~ remodelled unlit redstone torch
+~ fixed iron chains
+~ tweaked snowy grass block side
+~ tweaked diorite
+~ retextured bell floor posts and break particles
+~ lowered beach sand spawn rate to 50% (optifine/continuity)
+~ tweaked anti-aliasing on short grass, tall grass, seagrass, and tall seagrass
+~ fixed short grass break particles
 
 ITEMS
 ---
-+ textured copper torch
-+ textured waxed copper lanterns
-+ textured waxed copper bars
-+ textured waxed copper chains
-~ tweaked hopper minecart
++ added oxidisation states to copper tools based on durability
++ textured all spears
++ textured lunge enchanted books
++ textured netherite horse armour
++ textured all nautilus armours
++ textured camel husk, parched, nautilus, and zombie nautilus spawn eggs
+~ retextured nautilus shell
+~ retextured all horse armours
+~ retextured brown dye
+~ recoloured clay ball
+~ recoloured husk spawn egg
+~ tweaked ender dragon egg
+~ fixed birch button
+~ fixed leather horse armour overlays (1.21.11)
 
 ENTITIES
 ---
-+ textured copper flame particle
++ textured nautilus, zombie nautilus, and coral nautilus
++ textured camel husk
++ textured parched
++ textured all nautilus armours
+~ recoloured and tweaked husk
+~ tweaked zombie
+~ tweaked drowned
+~ recoloured white sheep
 
 OTHER
 ---
++ textured nautilus inventory
++ textured breath of the nautilus effect icon
+~ retextured status effect box
+~ fixed dark copper trim palette
+~ tweaked generic particle animation

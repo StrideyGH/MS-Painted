@@ -1,9 +1,10 @@
 {
+	"format_version": "1.21.6",
 	"credit": "Created by Stridey",
 	"ambientocclusion": false,
 	"textures": {
 		"bar": "block/bell_floor_beam",
-		"post": "block/stone",
+		"post": "block/bell_floor",
 		"particle": "block/bell_break"
 	},
 	"elements": [
@@ -28,9 +29,9 @@
 			"to": [16, 16, 10],
 			"faces": {
 				"north": {"uv": [0, 0, 1, 1], "texture": "#post"},
-				"east": {"uv": [0, 0, 1, 1], "texture": "#post", "cullface": "east"},
+				"east": {"uv": [0, 0, 5, 16], "texture": "#post", "cullface": "east"},
 				"south": {"uv": [0, 0, 1, 1], "texture": "#post"},
-				"west": {"uv": [0, 0, 1, 1], "texture": "#post"},
+				"west": {"uv": [0, 0, 5, 16], "texture": "#post", "cullface": "east"},
 				"up": {"uv": [0, 0, 1, 1], "texture": "#post", "cullface": "up"},
 				"down": {"uv": [0, 0, 1, 1], "texture": "#post", "cullface": "down"}
 			}
@@ -41,9 +42,9 @@
 			"rotation": {"angle": 0, "axis": "y", "origin": [-14, 0, 0]},
 			"faces": {
 				"north": {"uv": [0, 0, 1, 1], "texture": "#post"},
-				"east": {"uv": [0, 0, 1, 1], "texture": "#post"},
+				"east": {"uv": [0, 0, 5, 16], "texture": "#post", "cullface": "east"},
 				"south": {"uv": [0, 0, 1, 1], "texture": "#post"},
-				"west": {"uv": [0, 0, 1, 1], "texture": "#post", "cullface": "west"},
+				"west": {"uv": [0, 0, 5, 16], "texture": "#post", "cullface": "east"},
 				"up": {"uv": [0, 0, 1, 1], "texture": "#post", "cullface": "up"},
 				"down": {"uv": [0, 0, 1, 1], "texture": "#post", "cullface": "down"}
 			}
