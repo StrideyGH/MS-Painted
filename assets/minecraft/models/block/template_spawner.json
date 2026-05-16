@@ -1,11 +1,11 @@
 {
 	"credit": "Created by Stridey",
-	"parent": "block/cube_all",
+	"parent": "block/block",
 	"textures": {
 		"top": "#top",
-		"particle": "#side",
 		"side": "#side",
-		"bottom": "#bottom"
+		"bottom": "#bottom",
+		"particle": "#side"
 	},
 	"elements": [
 		{

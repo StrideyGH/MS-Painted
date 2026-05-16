@@ -1,4 +1,5 @@
 {
+	"format_version": "1.21.11",
 	"credit": "Created by Stridey",
 	"ambientocclusion": false,
 	"textures": {
@@ -7,10 +8,18 @@
 		"side": "block/cauldron_side",
 		"inside": "block/cauldron_inner",
 		"side_inner": "block/cauldron_side_inner",
-		"water": "block/cauldron_water",
+		"water": "block/water_still",
 		"particle": "block/cauldron_break"
 	},
 	"elements": [
+		{
+			"name": "water",
+			"from": [2, 15.25, 2],
+			"to": [14, 15.25, 14],
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "texture": "#water", "tintindex": 0, "cullface": "up"}
+			}
+		},
 		{
 			"from": [0, 3, 0],
 			"to": [2, 16, 16],
@@ -25,9 +34,9 @@
 		},
 		{
 			"from": [2, 3, 2],
-			"to": [14, 15.25, 14],
+			"to": [14, 4, 14],
 			"faces": {
-				"up": {"uv": [0, 0, 16, 16], "texture": "#water", "cullface": "up"},
+				"up": {"uv": [2, 2, 14, 14], "texture": "#inside"},
 				"down": {"uv": [2, 2, 14, 14], "texture": "#inside"}
 			}
 		},

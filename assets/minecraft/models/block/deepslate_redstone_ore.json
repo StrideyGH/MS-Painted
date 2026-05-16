@@ -1,7 +1,40 @@
 {
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "minecraft:block/deepslate_redstone_ore_top",
-    "side": "minecraft:block/deepslate_redstone_ore"
-  }
+	"credit": "Created by Stridey",
+	"parent": "block/block",
+	"textures": {
+		"deepslate_side": "block/deepslate_redstone_ore",
+		"ore_side": "block/deepslate_redstone_ore_emissive",
+		"deepslate_top": "block/deepslate_redstone_ore_top",
+		"ore_top": "block/deepslate_redstone_ore_top_emissive",
+		"particle": "block/deepslate_redstone_ore_break"
+	},
+	"elements": [
+		{
+			"name": "deepslate",
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#deepslate_side", "cullface": "north"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#deepslate_side", "cullface": "east"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#deepslate_side", "cullface": "south"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#deepslate_side", "cullface": "west"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#deepslate_top", "cullface": "up"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#deepslate_top", "cullface": "down"}
+			}
+		},
+		{
+			"name": "ore",
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"light_emission": 8,
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#ore_side", "cullface": "north"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#ore_side", "cullface": "east"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#ore_side", "cullface": "south"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#ore_side", "cullface": "west"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#ore_top", "cullface": "up"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#ore_top", "cullface": "down"}
+			}
+		}
+	]
 }

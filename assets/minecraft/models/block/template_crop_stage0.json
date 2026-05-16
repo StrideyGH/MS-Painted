@@ -1,0 +1,20 @@
+{
+	"credit": "Created by Stridey",
+	"ambientocclusion": false,
+	"textures": {
+		"crop": "#crop",
+		"particle": "#crop"
+	},
+	"elements": [
+		{
+			"from": [0, 0.025, 0],
+			"to": [16, 0.025, 16],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0.025, 0]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "texture": "#crop"},
+				"down": {"uv": [16, 0, 0, 16], "rotation": 180, "texture": "#crop", "cullface": "down"}
+			}
+		}
+	]
+}

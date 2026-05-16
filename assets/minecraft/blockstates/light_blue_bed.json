@@ -1,19 +1,64 @@
 {
   "variants": {
-    "facing=north,occupied=true,part=foot": {
-      "model": "block/light_blue_bed_occupied"
+    "occupied=false,facing=east,part=foot": {
+      "model": "minecraft:block/light_blue_bed_foot",
+      "y": 90
     },
-    "facing=south,occupied=true,part=foot": {
-      "y": 180,
-      "model": "block/light_blue_bed_occupied"
+    "occupied=false,facing=east,part=head": {
+      "model": "minecraft:block/light_blue_bed_head",
+      "y": 90
     },
-    "facing=east,occupied=true,part=foot": {
-	  "y": 90, 
-      "model": "block/light_blue_bed_occupied"
+    "occupied=false,facing=north,part=foot": {
+      "model": "minecraft:block/light_blue_bed_foot"
     },
-    "facing=west,occupied=true,part=foot": {
-      "y": 270,
-      "model": "block/light_blue_bed_occupied"
+    "occupied=false,facing=north,part=head": {
+      "model": "minecraft:block/light_blue_bed_head"
+    },
+    "occupied=false,facing=south,part=foot": {
+      "model": "minecraft:block/light_blue_bed_foot",
+      "y": 180
+    },
+    "occupied=false,facing=south,part=head": {
+      "model": "minecraft:block/light_blue_bed_head",
+      "y": 180
+    },
+    "occupied=false,facing=west,part=foot": {
+      "model": "minecraft:block/light_blue_bed_foot",
+      "y": 270
+    },
+    "occupied=false,facing=west,part=head": {
+      "model": "minecraft:block/light_blue_bed_head",
+      "y": 270
+    },
+    "occupied=true,facing=east,part=foot": {
+      "model": "minecraft:block/light_blue_bed_foot_occupied",
+      "y": 90
+    },
+    "occupied=true,facing=east,part=head": {
+      "model": "minecraft:block/light_blue_bed_head_occupied",
+      "y": 90
+    },
+    "occupied=true,facing=north,part=foot": {
+      "model": "minecraft:block/light_blue_bed_foot_occupied"
+    },
+    "occupied=true,facing=north,part=head": {
+      "model": "minecraft:block/light_blue_bed_head_occupied"
+    },
+    "occupied=true,facing=south,part=foot": {
+      "model": "minecraft:block/light_blue_bed_foot_occupied",
+      "y": 180
+    },
+    "occupied=true,facing=south,part=head": {
+      "model": "minecraft:block/light_blue_bed_head_occupied",
+      "y": 180
+    },
+    "occupied=true,facing=west,part=foot": {
+      "model": "minecraft:block/light_blue_bed_foot_occupied",
+      "y": 270
+    },
+    "occupied=true,facing=west,part=head": {
+      "model": "minecraft:block/light_blue_bed_head_occupied",
+      "y": 270
     }
   }
 }

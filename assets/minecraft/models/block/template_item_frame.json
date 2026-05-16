@@ -1,7 +1,8 @@
 {
 	"credit": "Created by Stridey",
 	"textures": {
-		"frame": "#frame"
+		"frame": "#frame",
+		"particle": "#frame"
 	},
 	"elements": [
 		{

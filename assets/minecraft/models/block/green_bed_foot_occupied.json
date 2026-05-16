@@ -1,0 +1,8 @@
+{
+	"parent": "block/bed_foot_occupied",
+	"textures": {
+		"end": "block/green_bed_foot_end",
+		"side": "block/green_bed_foot_side",
+		"top": "block/green_bed_foot_top"
+	}
+}

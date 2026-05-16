@@ -1,0 +1,8 @@
+{
+	"parent": "block/template_wall_polished_side_tall",
+	"textures": {
+		"particle": "block/polished_cinnabar",
+		"top": "block/polished_cinnabar_wall",
+		"side": "block/polished_cinnabar"
+	}
+}

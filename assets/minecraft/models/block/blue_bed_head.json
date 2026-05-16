@@ -1,0 +1,7 @@
+{
+	"parent": "block/bed_head",
+	"textures": {
+		"side": "block/blue_bed_head_side",
+		"top": "block/blue_bed_head_top"
+	}
+}

@@ -1,5 +1,6 @@
 {
 	"credit": "Created by Stridey",
+	"parent": "block/block",
 	"textures": {
 		"end": "block/beehive_end",
 		"front": "block/beehive_front_honey",

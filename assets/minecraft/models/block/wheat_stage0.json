@@ -1,0 +1,6 @@
+{
+	"parent": "block/template_crop_stage0",
+	"textures": {
+		"crop": "block/wheat_stage0"
+	}
+}

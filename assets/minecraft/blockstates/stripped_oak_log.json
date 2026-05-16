@@ -1,0 +1,17 @@
+{
+  "variants": {
+    "axis=x": [
+		{ "model": "minecraft:block/stripped_oak_log", "x": 270, "y": 90 },
+		{ "model": "minecraft:block/stripped_oak_log", "x": 90, "y": 90 }
+	],
+    "axis=y": [
+		{ "model": "minecraft:block/stripped_oak_log" },
+		{ "model": "minecraft:block/stripped_oak_log", "x": 180 }
+	],
+    "axis=z": [
+		{ "model": "minecraft:block/stripped_oak_log", "x": 90 },
+		{ "model": "minecraft:block/stripped_oak_log", "x": 270 }
+		{ "model": "minecraft:block/stripped_oak_log", "x": 270 }
+	]
+  }
+}

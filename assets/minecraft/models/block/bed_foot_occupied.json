@@ -1,0 +1,50 @@
+{
+	"credit": "Created by Stridey",
+	"ambientocclusion": false,
+	"textures": {
+		"end": "#end",
+		"side": "#side",
+		"top": "#top",
+		"underside": "block/bed_underside",
+		"particle": "block/bed_break"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 9, 16],
+			"faces": {
+				"east": {"uv": [0, 7, 16, 16], "texture": "#side"},
+				"south": {"uv": [0, 7, 16, 16], "texture": "#end"},
+				"west": {"uv": [16, 7, 0, 16], "texture": "#side"}
+			}
+		},
+		{
+			"from": [0, 0, 16],
+			"to": [16, 3, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 16]},
+			"faces": {
+				"north": {"uv": [0, 13, 16, 16], "texture": "#end"},
+				"east": {"uv": [16, 13, 0, 16], "texture": "#side"},
+				"west": {"uv": [0, 13, 16, 16], "texture": "#side"}
+			}
+		},
+		{
+			"from": [0, 3, 0],
+			"to": [16, 3, 16],
+			"faces": {
+				"down": {"uv": [0, 0, 16, 16], "texture": "#underside"}
+			}
+		},
+		{
+			"from": [0, 9, 0],
+			"to": [16, 15.5, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 9, 0]},
+			"faces": {
+				"east": {"uv": [0, 6.75, 16, 9.5], "texture": "#side"},
+				"south": {"uv": [0, 6.75, 16, 9.5], "texture": "#end"},
+				"west": {"uv": [0, 6.75, 16, 9.5], "texture": "#side"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#top"}
+			}
+		}
+	]
+}

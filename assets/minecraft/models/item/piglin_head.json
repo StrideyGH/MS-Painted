@@ -2,7 +2,8 @@
 	"credit": "Created by Stridey",
 	"texture_size": [512, 512],
 	"textures": {
-		"texture": "entity/piglin/piglin"
+		"texture": "entity/piglin/piglin",
+		"particle": "block/stripped_spruce_log"
 	},
 	"elements": [
 		{

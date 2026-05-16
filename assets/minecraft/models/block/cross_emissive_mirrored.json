@@ -2,9 +2,9 @@
 	"credit": "Created by Stridey",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "#cross",
-		"cross": "#cross"
-		"cross_emissive": "#cross_emissive"
+		"cross": "#cross",
+		"cross_emissive": "#cross_emissive",
+		"particle": "#cross"
 	},
 	"elements": [
 		{

@@ -2,9 +2,9 @@
   "multipart": [
     {
       "apply": [
-        {
-          "model": "minecraft:block/bamboo_thin"
-        }
+        { "model": "minecraft:block/bamboo_thin" },
+        { "model": "minecraft:block/bamboo2_thin" },
+        { "model": "minecraft:block/bamboo3_thin" }
       ],
       "when": {
         "age": "0"
@@ -12,9 +12,9 @@
     },
     {
       "apply": [
-        {
-          "model": "minecraft:block/bamboo_thick"
-        }
+        { "model": "minecraft:block/bamboo_thick" },
+        { "model": "minecraft:block/bamboo2_thick" },
+        { "model": "minecraft:block/bamboo3_thick" }
       ],
       "when": {
         "age": "1"

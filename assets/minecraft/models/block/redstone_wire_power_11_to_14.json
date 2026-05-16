@@ -1,6 +1,0 @@
-{
-	"parent": "block/template_redstone_wire",
-	"textures": {
-		"redstone": "block/redstone_wire_power_11_to_14"
-	}
-}

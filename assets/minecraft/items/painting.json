@@ -359,7 +359,7 @@
         "when": "dennis",
         "model": {
           "type": "model",
-          "model": "item/painting/wip"
+          "model": "item/painting/dennis"
         }
       }
     ],

@@ -1,10 +1,9 @@
 {
 	"credit": "Created by Stridey",
-	"parent": "item/generated",
 	"textures": {
-		"particle": "#top",
 		"top": "#top",
-		"bottom": "#bottom"
+		"bottom": "#bottom",
+		"particle": "#top"
 	},
 	"elements": [
 		{

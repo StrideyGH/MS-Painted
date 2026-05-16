@@ -1,11 +1,12 @@
 {
-  "parent": "minecraft:block/cube",
+  "parent": "block/cube",
   "textures": {
-    "up": "minecraft:block/bricks2",
-    "down": "minecraft:block/bricks3",
-    "north": "minecraft:block/bricks4",
-    "west": "minecraft:block/bricks5",
-    "south": "minecraft:block/bricks6",
-    "east": "minecraft:block/bricks7"
+    "up": "block/bricks2",
+    "down": "block/bricks3",
+    "north": "block/bricks4",
+    "west": "block/bricks5",
+    "south": "block/bricks6",
+    "east": "block/bricks7",
+    "particle": "block/bricks"
   }
 }

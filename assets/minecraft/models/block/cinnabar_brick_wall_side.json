@@ -1,0 +1,8 @@
+{
+	"parent": "block/template_wall_side",
+	"textures": {
+		"particle": "block/cinnabar_bricks",
+		"top": "block/cinnabar_brick_wall",
+		"side": "block/cinnabar_bricks"
+	}
+}

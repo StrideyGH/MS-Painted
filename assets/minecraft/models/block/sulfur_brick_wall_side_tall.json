@@ -1,0 +1,8 @@
+{
+	"parent": "block/template_wall_side_tall",
+	"textures": {
+		"particle": "block/sulfur_bricks",
+		"top": "block/sulfur_brick_wall",
+		"side": "block/sulfur_bricks"
+	}
+}

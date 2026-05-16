@@ -1,5 +1,5 @@
 {
-	"parent": "block/template_wall_side",
+	"parent": "block/template_wall_polished_side",
 	"textures": {
 		"particle": "block/polished_deepslate",
 		"top": "block/polished_deepslate_wall",

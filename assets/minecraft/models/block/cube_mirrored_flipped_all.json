@@ -1,5 +1,9 @@
 {
 	"credit": "Created by Stridey",
+	"textures": {
+		"particle": "#all",
+		"all": "#all"
+	},
 	"elements": [
 		{
 			"from": [0, 0, 0],

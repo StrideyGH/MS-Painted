@@ -1,7 +1,7 @@
 {
-	"parent": "block/slab_double",
-	"textures": {
-		"ends": "block/andesite4",
-		"sides": "block/andesite_quarters4"
-	}
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "block/andesite4",
+    "side": "block/andesite_quarters4"
+  }
 }

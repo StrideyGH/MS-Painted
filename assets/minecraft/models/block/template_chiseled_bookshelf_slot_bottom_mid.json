@@ -2,7 +2,8 @@
 	"credit": "Created by Stridey",
 	"texture_size": [128, 128],
 	"textures": {
-		"texture": "#texture"
+		"texture": "#texture",
+		"particle": "#texture"
 	},
 	"elements": [
 		{

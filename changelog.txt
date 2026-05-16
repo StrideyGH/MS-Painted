@@ -1,53 +1,92 @@
 	
-	MS Painted for 1.21-1.21.11 (v2.45)
+	MS Painted for 26.1 - 26.2 snapshot 7 (v2.46)
 	
 BLOCKS
 ---
-+ added random rotation to snow layers
-+ added random rotation to tnt
-~ retextured all terracottas
-~ remodelled sea grass to cross model
-~ remodelled unlit redstone torch
-~ fixed iron chains
-~ tweaked snowy grass block side
-~ tweaked diorite
-~ retextured bell floor posts and break particles
-~ lowered beach sand spawn rate to 50% (optifine/continuity)
-~ tweaked anti-aliasing on short grass, tall grass, seagrass, and tall seagrass
-~ fixed short grass break particles
++ textured golden dandelion
++ textured sulphur, potent sulphur, polished sulphur, chiseled sulphur, & sulphur bricks
++ textured cinnabar, polished cinnabar, chiseled cinnabar, & cinnabar bricks
++ textured sulphur spike
+~ updated all signs and sign UIs (26.2)
+~ retextured and remodelled fence and fence gates
+~ retextured cocoa beans
+~ remodelled redstone ore to be emissive
+~ retextured bed underside
+~ remodelled beds (26.2)
+~ retextured basalt top
+~ retextured wheat, potato and carrot stage 0
+~ tweaked all polished material walls
+~ tweaked stage 6 wheat
++ added bamboo variants
+~ recoloured glass
+~ recoloured water
+~ reduced resolution of redstone wire
+- removed unused wip redstone wire textures
+~ fixed anti-aliasing on many blocks
 
 ITEMS
 ---
-+ added oxidisation states to copper tools based on durability
-+ textured all spears
-+ textured lunge enchanted books
-+ textured netherite horse armour
-+ textured all nautilus armours
-+ textured camel husk, parched, nautilus, and zombie nautilus spawn eggs
-~ retextured nautilus shell
-~ retextured all horse armours
-~ retextured brown dye
-~ recoloured clay ball
-~ recoloured husk spawn egg
-~ tweaked ender dragon egg
-~ fixed birch button
-~ fixed leather horse armour overlays (1.21.11)
++ textured bounce music disc
++ textured dennis painting (renamed to Good Boy)
++ textured vanilla tweaks rotation wrench
+~ retextured magma cream
+~ retextured sea pickle
+~ retextured ruby
+~ tweaked mending enchanted book
+~ tweaked blaze spawn egg
+~ tweaked ocelot spawn egg
+~ tweaked flint
+~ recoloured strider spawn egg
+~ recoloured raw salmon
+- removed stray white pixel on mule spawn egg
+~ fixed shield position on shelf
+~ fixed beehive model when dropped
 
 ENTITIES
 ---
-+ textured nautilus, zombie nautilus, and coral nautilus
-+ textured camel husk
-+ textured parched
-+ textured all nautilus armours
-~ recoloured and tweaked husk
-~ tweaked zombie
-~ tweaked drowned
-~ recoloured white sheep
++ textured all baby mobs :3
++ textured all baby humanoid armour
++ textured sulphur cube
++ added emissive properties to drowned and gurgle (optifine/entity texture features)
+~ tweaked leather helmet overlay
+~ tweaked zombie & zombie villager
+~ tweaked snow villager clothing
+~ tweaked baby trader llama harness
+~ tweaked husk
+~ tweaked zombie horse
+~ tweaked warm chicken
+~ tweaked dolphin
+~ tweaked fox
+~ tweaked cyan axolotl
+~ tweaked goat
+~ tweaked ocelot & all cats
+~ tweaked all wolves
+~ tweaked all pandas
+~ tweaked some horse patterns
+~ recoloured parched
+~ recoloured strider
+~ recoloured chestnut and rusty wolves
+~ recoloured swamp villager clothing
+~ tweaked savanna villager clothing
+~ tweaked jungle villager clothing
+~ updated inventory text shader (credit to ioblackshaw - https://vanillatweaks.net)
+~ updated leash shader (credit to ioblackshaw - https://enchanted.games)
+~ updated block outline shader (credit to ioblackshaw - https://enchanted.games)
+~ fixed all entities that broke in 26.1-snapshot-2
+~ fixed baby rabbit feet
+~ fixed arrows inconsistent rendering
 
 OTHER
 ---
-+ textured nautilus inventory
-+ textured breath of the nautilus effect icon
-~ retextured status effect box
-~ fixed dark copper trim palette
-~ tweaked generic particle animation
++ textured dennis painting (renamed to Good Boy)
++ textured gyser eruption particles
+~ retextured medatative painting
+~ retextured glint
+~ animated falling leaf
+~ tweaked enchantment glint
+~ tweaked creative inventory UI
+~ tweaked loom UI
+~ tweaked stonecutter UI
+~ recoloured dolphin's grace effect icon
+~ fixed bad omen effect icon
+~ fixed villager trade arrows

@@ -1,0 +1,6 @@
+{
+	"parent": "block/bamboo_thin",
+	"textures": {
+		"cross": "block/bamboo3"
+	}
+}

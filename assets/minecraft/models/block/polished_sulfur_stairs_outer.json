@@ -1,0 +1,10 @@
+{
+	"parent": "block/outer_stairs_bordered",
+	"textures": {
+		"stairs_side": "block/polished_sulfur_stairs_side",
+		"particle": "block/polished_sulfur",
+		"full_block": "block/polished_sulfur",
+		"quarters": "block/polished_sulfur_quarters",
+		"slab_side": "block/polished_sulfur_slab_side"
+	}
+}

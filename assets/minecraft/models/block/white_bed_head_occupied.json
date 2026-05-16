@@ -1,0 +1,9 @@
+{
+	"parent": "block/bed_head_occupied",
+	"textures": {
+		"side": "block/white_bed_head_side",
+		"top": "block/white_bed_head_top",
+		"side_occupied": "block/white_bed_head_side_occupied",
+		"top_occupied": "block/white_bed_head_top_occupied"
+	}
+}

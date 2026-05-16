@@ -1,0 +1,9 @@
+{
+	"parent": "block/stairs_bordered",
+	"textures": {
+		"particle": "block/polished_cinnabar_stairs_side",
+		"side": "block/polished_cinnabar_stairs_side",
+		"top": "block/polished_cinnabar_slab_side",
+		"bottom": "block/polished_cinnabar"
+	}
+}
