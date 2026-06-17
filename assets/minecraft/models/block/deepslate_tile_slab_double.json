@@ -2,6 +2,6 @@
   "parent": "block/cube_column",
   "textures": {
     "end": "block/deepslate_tiles",
-    "side": "block/deepslate_tile_slab_side"
+    "side": "block/deepslate_tile_quarters"
   }
 }

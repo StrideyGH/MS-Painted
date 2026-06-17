@@ -1,92 +1,41 @@
 	
-	MS Painted for 26.1 - 26.2 snapshot 7 (v2.46)
+	MS Painted for 26.1 - 26.2 (v2.47)
 	
 BLOCKS
 ---
-+ textured golden dandelion
-+ textured sulphur, potent sulphur, polished sulphur, chiseled sulphur, & sulphur bricks
-+ textured cinnabar, polished cinnabar, chiseled cinnabar, & cinnabar bricks
-+ textured sulphur spike
-~ updated all signs and sign UIs (26.2)
-~ retextured and remodelled fence and fence gates
-~ retextured cocoa beans
-~ remodelled redstone ore to be emissive
-~ retextured bed underside
-~ remodelled beds (26.2)
-~ retextured basalt top
-~ retextured wheat, potato and carrot stage 0
-~ tweaked all polished material walls
-~ tweaked stage 6 wheat
-+ added bamboo variants
-~ recoloured glass
-~ recoloured water
-~ reduced resolution of redstone wire
-- removed unused wip redstone wire textures
-~ fixed anti-aliasing on many blocks
+~ recoloured and tweaked granite
+~ retextured chiseled nether bricks
+~ retextured blackstone quarters
+~ retextured deepslate tile quarters
+~ fixed purpur and quartz pillars in 26.2 pre1
++ added cracked deepslate tiles random rotations
++ added shifting texture to cake when eaten
+~ updated beetroots stage 0 to match all other crops
+~ tweaked stone
+~ tweaked deepslate side
+~ tweaked quartz bricks
+~ tweaked scaffolding top
+~ tweaked cut sandstone and cut red sandstone
+~ tweaked coarse dirt
+~ tweaked grass block top grayscale
+~ tweaked podzol top grayscale
 
 ITEMS
 ---
-+ textured bounce music disc
-+ textured dennis painting (renamed to Good Boy)
-+ textured vanilla tweaks rotation wrench
-~ retextured magma cream
-~ retextured sea pickle
-~ retextured ruby
-~ tweaked mending enchanted book
-~ tweaked blaze spawn egg
-~ tweaked ocelot spawn egg
-~ tweaked flint
-~ recoloured strider spawn egg
-~ recoloured raw salmon
-- removed stray white pixel on mule spawn egg
-~ fixed shield position on shelf
-~ fixed beehive model when dropped
++ textured endboss painting
++ textured fern painting
+~ tweaked shulker shell
 
 ENTITIES
 ---
-+ textured all baby mobs :3
-+ textured all baby humanoid armour
-+ textured sulphur cube
-+ added emissive properties to drowned and gurgle (optifine/entity texture features)
-~ tweaked leather helmet overlay
-~ tweaked zombie & zombie villager
-~ tweaked snow villager clothing
-~ tweaked baby trader llama harness
-~ tweaked husk
-~ tweaked zombie horse
-~ tweaked warm chicken
-~ tweaked dolphin
-~ tweaked fox
-~ tweaked cyan axolotl
-~ tweaked goat
-~ tweaked ocelot & all cats
-~ tweaked all wolves
-~ tweaked all pandas
-~ tweaked some horse patterns
-~ recoloured parched
-~ recoloured strider
-~ recoloured chestnut and rusty wolves
-~ recoloured swamp villager clothing
-~ tweaked savanna villager clothing
-~ tweaked jungle villager clothing
-~ updated inventory text shader (credit to ioblackshaw - https://vanillatweaks.net)
-~ updated leash shader (credit to ioblackshaw - https://enchanted.games)
-~ updated block outline shader (credit to ioblackshaw - https://enchanted.games)
-~ fixed all entities that broke in 26.1-snapshot-2
-~ fixed baby rabbit feet
-~ fixed arrows inconsistent rendering
++ textured small sulphur cube
++ textured endboss painting
++ textured fern painting
 
 OTHER
 ---
-+ textured dennis painting (renamed to Good Boy)
-+ textured gyser eruption particles
-~ retextured medatative painting
-~ retextured glint
-~ animated falling leaf
-~ tweaked enchantment glint
-~ tweaked creative inventory UI
-~ tweaked loom UI
-~ tweaked stonecutter UI
-~ recoloured dolphin's grace effect icon
-~ fixed bad omen effect icon
-~ fixed villager trade arrows
++ added Axiom support
++ textured send friend request button
+~ tweaked gyser particles
+~ tweaked curly border and small stripes shield banner patterns
+~ retextured world error/warning exclamation mark icons

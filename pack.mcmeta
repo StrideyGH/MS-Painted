@@ -1,7 +1,7 @@
 ﻿{
   "pack": {
     "min_format": 84,
-    "max_format": 87,
+    "max_format": 88,
     "description": "\u00a7eMS Painted\n\u00a77By Stridey"
   },
 	"overlays": {
@@ -10,11 +10,6 @@
 				"min_format": 84,
 				"max_format": 84,
 				"directory": "overlay_84"
-			},
-			{
-				"min_format": 84,
-				"max_format": 86,
-				"directory": "overlay_84_86"
 			}
 		]
 	}

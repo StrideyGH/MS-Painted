@@ -2,7 +2,7 @@
 	"parent": "block/template_wall_side",
 	"textures": {
 		"particle": "block/prismarine",
-		"top": "block/prismarine_slab_side",
+		"top": "block/prismarine_quarters",
 		"side": "block/prismarine"
 	}
 }

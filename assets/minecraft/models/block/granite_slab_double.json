@@ -1,7 +1,7 @@
 {
 	"parent": "block/cube_column",
 	"textures": {
-		"side": "block/granite_slab_side",
+		"side": "block/granite",
 		"end": "block/granite"
 	}
 }

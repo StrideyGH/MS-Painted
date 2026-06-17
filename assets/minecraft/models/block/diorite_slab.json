@@ -3,6 +3,6 @@
     "textures": {
         "bottom": "block/diorite",
         "top": "block/diorite",
-        "side": "block/diorite_slab_side"
+        "side": "block/diorite_quarters"
     }
 }

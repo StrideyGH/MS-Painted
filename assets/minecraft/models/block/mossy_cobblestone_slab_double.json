@@ -2,6 +2,6 @@
   "parent": "block/cube_column",
   "textures": {
     "end": "block/mossy_cobblestone",
-    "side": "block/mossy_cobblestone_slab_side"
+    "side": "block/mossy_cobblestone_quarters"
   }
 }

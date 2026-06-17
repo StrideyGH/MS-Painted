@@ -1,9 +1,9 @@
 {
 	"parent": "block/inner_stairs_bordered",
 	"textures": {
-		"quarters": "block/granite_slab_side",
+		"quarters": "block/granite",
 		"particle": "block/granite",
 		"full_block": "block/granite",
-		"stairs_side": "block/granite_slab_side"
+		"stairs_side": "block/granite"
 	}
 }

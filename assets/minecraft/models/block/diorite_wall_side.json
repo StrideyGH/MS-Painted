@@ -2,7 +2,7 @@
 	"parent": "block/template_wall_side",
 	"textures": {
 		"particle": "block/diorite",
-		"top": "block/diorite_slab_side",
+		"top": "block/diorite_quarters",
 		"side": "block/diorite"
 	}
 }

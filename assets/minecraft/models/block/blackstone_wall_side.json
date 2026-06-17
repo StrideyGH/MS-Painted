@@ -2,7 +2,7 @@
 	"parent": "block/template_wall_side",
 	"textures": {
 		"particle": "block/blackstone",
-		"top": "block/blackstone_wall",
+		"top": "block/blackstone_quarters",
 		"side": "block/blackstone"
 	}
 }

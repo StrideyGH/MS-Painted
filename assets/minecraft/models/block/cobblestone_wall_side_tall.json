@@ -2,7 +2,7 @@
 	"parent": "block/template_wall_side_tall",
 	"textures": {
 		"particle": "block/cobblestone",
-		"top": "block/cobblestone_slab_side",
+		"top": "block/cobblestone_quarters",
 		"side": "block/cobblestone"
 	}
 }

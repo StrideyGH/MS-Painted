@@ -1,9 +1,9 @@
 {
 	"parent": "block/stairs_bordered",
 	"textures": {
-		"particle": "block/cobblestone_slab_side",
-		"side": "block/cobblestone_slab_side",
-		"top": "block/cobblestone_slab_side",
+		"particle": "block/cobblestone_quarters",
+		"side": "block/cobblestone_quarters",
+		"top": "block/cobblestone_quarters",
 		"bottom": "block/cobblestone"
 	}
 }

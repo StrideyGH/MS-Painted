@@ -1,9 +1,9 @@
 {
 	"parent": "block/stairs_bordered",
 	"textures": {
-		"particle": "block/deepslate_tile_slab_side",
-		"side": "block/deepslate_tile_slab_side",
-		"top": "block/deepslate_tile_slab_side",
+		"particle": "block/deepslate_tile_quarters",
+		"side": "block/deepslate_tile_quarters",
+		"top": "block/deepslate_tile_quarters",
 		"bottom": "block/deepslate_tiles"
 	}
 }

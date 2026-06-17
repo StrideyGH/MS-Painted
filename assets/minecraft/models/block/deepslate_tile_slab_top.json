@@ -3,6 +3,6 @@
     "textures": {
         "bottom": "block/deepslate_tiles",
         "top": "block/deepslate_tiles",
-        "side": "block/deepslate_tile_slab_side"
+        "side": "block/deepslate_tile_quarters"
     }
 }

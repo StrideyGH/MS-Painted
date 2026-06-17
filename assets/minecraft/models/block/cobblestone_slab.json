@@ -3,6 +3,6 @@
     "textures": {
         "bottom": "block/cobblestone",
         "top": "block/cobblestone",
-        "side": "block/cobblestone_slab_side"
+        "side": "block/cobblestone_quarters"
     }
 }

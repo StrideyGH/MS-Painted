@@ -1,9 +1,9 @@
 {
 	"parent": "block/inner_stairs_bordered",
 	"textures": {
-		"quarters": "block/prismarine_slab_side",
+		"quarters": "block/prismarine_quarters",
 		"particle": "block/prismarine",
 		"full_block": "block/prismarine",
-		"stairs_side": "block/prismarine_slab_side"
+		"stairs_side": "block/prismarine_quarters"
 	}
 }

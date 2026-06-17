@@ -3,6 +3,6 @@
     "textures": {
         "bottom": "block/prismarine",
         "top": "block/prismarine",
-        "side": "block/prismarine_slab_side"
+        "side": "block/prismarine_quarters"
     }
 }

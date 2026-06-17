@@ -2,7 +2,7 @@
 	"parent": "block/template_wall_side",
 	"textures": {
 		"particle": "block/mossy_cobblestone",
-		"top": "block/mossy_cobblestone_slab_side",
+		"top": "block/mossy_cobblestone_quarters",
 		"side": "block/mossy_cobblestone"
 	}
 }

@@ -2,6 +2,6 @@
   "parent": "block/cube_column",
   "textures": {
     "end": "block/blackstone",
-    "side": "block/blackstone_slab_side"
+    "side": "block/blackstone_quarters"
   }
 }

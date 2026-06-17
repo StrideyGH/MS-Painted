@@ -3,7 +3,7 @@
         "particle": "block/cake_side",
         "bottom": "block/cake_bottom",
         "top": "block/cake_top_slice1",
-        "side": "block/cake_side",
+        "side": "block/cake_side2",
         "inside": "block/cake_inner"
     },
     "elements": [

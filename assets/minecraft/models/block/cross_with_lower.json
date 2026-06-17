@@ -3,8 +3,8 @@
 	"ambientocclusion": false,
 	"texture_size": [16, 32],
 	"textures": {
-		"particle": "block/short_grass",
-		"cross": "block/short_grass"
+		"particle": "#cross",
+		"cross": "#cross"
 	},
 	"elements": [
 		{

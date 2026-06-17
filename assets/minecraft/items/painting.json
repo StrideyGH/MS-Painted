@@ -324,14 +324,14 @@
         "when": "endboss",
         "model": {
           "type": "model",
-          "model": "item/painting/wip"
+          "model": "item/painting/endboss"
         }
       },
       {
         "when": "fern",
         "model": {
           "type": "model",
-          "model": "item/painting/wip"
+          "model": "item/painting/fern"
         }
       },
       {

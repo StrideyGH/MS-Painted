@@ -1,0 +1,18 @@
+{
+	"credit": "Created by Stridey",
+	"parent": "item/compass_00",
+	"textures": {
+		"layer0": "item/compass"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 8],
+			"to": [16, 16, 8],
+			"rotation": {"x": 0, "y": 0, "z": -135, "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [16, 0, 0, 16], "texture": "#layer0"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#layer0"}
+			}
+		}
+	]
+}

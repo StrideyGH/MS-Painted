@@ -1,9 +1,9 @@
 {
 	"parent": "block/inner_stairs_bordered",
 	"textures": {
-		"quarters": "block/mossy_cobblestone_slab_side",
+		"quarters": "block/mossy_cobblestone_quarters",
 		"particle": "block/mossy_cobblestone",
 		"full_block": "block/mossy_cobblestone",
-		"stairs_side": "block/mossy_cobblestone_slab_side"
+		"stairs_side": "block/mossy_cobblestone_quarters"
 	}
 }

@@ -2,7 +2,7 @@
 	"parent": "block/template_wall_side_tall",
 	"textures": {
 		"particle": "block/deepslate_tiles",
-		"top": "block/deepslate_tile_slab_side",
+		"top": "block/deepslate_tile_quarters",
 		"side": "block/deepslate_tiles"
 	}
 }
