@@ -1,0 +1,6 @@
+{
+	"parent": "item/shulker_box_inventory",
+	"textures": {
+		"texture": "item/magenta_shulker_box_inventory"
+	}
+}

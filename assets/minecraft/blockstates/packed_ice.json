@@ -2,7 +2,9 @@
   "variants": {
     "": [
 	{ "model": "minecraft:block/packed_ice" },
-	{ "model": "minecraft:block/packed_ice", "y": 180, "x": 180 }
+	{ "model": "minecraft:block/packed_ice", "y": 180, "x": 180 },
+	{ "model": "minecraft:block/packed_ice2" },
+	{ "model": "minecraft:block/packed_ice2", "y": 180, "x": 180 }
 	]
   }
 }

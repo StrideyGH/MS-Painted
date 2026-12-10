@@ -1,0 +1,8 @@
+{
+	"parent": "block/template_wall_side_tall",
+	"textures": {
+		"top": "block/packed_ice_brick_wall",
+		"side": "block/packed_ice_bricks",
+		"side_front": "block/packed_ice_brick_wall"
+	}
+}

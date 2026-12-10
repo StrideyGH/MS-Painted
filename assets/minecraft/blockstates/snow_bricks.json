@@ -1,0 +1,8 @@
+{
+	"variants": {
+		"": [
+			{ "model": "minecraft:block/snow_bricks" },
+			{ "model": "minecraft:block/snow_bricks_mirrored" }
+		]
+	}
+}

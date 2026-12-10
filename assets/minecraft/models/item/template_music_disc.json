@@ -1,1 +1,9 @@
-{ "parent": "item/generated" }
+{
+  "parent": "item/generated",
+  "display": {
+    "on_shelf": {
+      "rotation": [ 0, 90, 0 ],
+      "scale": [ 2, 1.9, 2 ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "item/chest_inventory",
+	"textures": {
+		"texture": "item/waxed_oxidized_copper_chest_inventory"
+	}
+}

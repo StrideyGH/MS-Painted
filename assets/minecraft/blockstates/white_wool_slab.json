@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "type=bottom": [
+		{ "model": "block/white_wool_slab" },
+		{ "model": "block/white_wool_slab", "y": 90 },
+		{ "model": "block/white_wool_slab", "y": 180 },
+		{ "model": "block/white_wool_slab", "y": 270 }
+	  ],
+    "type=top": [
+		{ "model": "block/white_wool_slab_top" },
+		{ "model": "block/white_wool_slab_top", "y": 90 },
+		{ "model": "block/white_wool_slab_top", "y": 180 },
+		{ "model": "block/white_wool_slab_top", "y": 270 }
+	  ],
+    "type=double": [
+		{ "model": "block/white_wool_slab_double" },
+		{ "model": "block/white_wool_slab_double", "y": 90 },
+		{ "model": "block/white_wool_slab_double", "y": 180 },
+		{ "model": "block/white_wool_slab_double", "y": 270 }
+	  ]
+  }
+}

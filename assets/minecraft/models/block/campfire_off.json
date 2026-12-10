@@ -1,0 +1,7 @@
+{
+	"parent": "block/template_campfire_off",
+	"textures": {
+		"log": "block/campfire_log",
+		"particle": "block/oak_log"
+	}
+}

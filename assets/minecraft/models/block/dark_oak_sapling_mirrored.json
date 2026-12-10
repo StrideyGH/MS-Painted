@@ -1,0 +1,6 @@
+{
+	"parent": "block/cross_mirrored",
+	"textures": {
+		"cross": "block/dark_oak_sapling"
+	}
+}

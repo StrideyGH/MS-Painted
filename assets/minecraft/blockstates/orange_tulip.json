@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+	{ "model": "minecraft:block/orange_tulip" },
+	{ "model": "minecraft:block/orange_tulip_mirrored" }
+	]
+  }
+}

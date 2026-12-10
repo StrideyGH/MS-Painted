@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "": [
+            { "model": "minecraft:block/bush" },
+            { "model": "minecraft:block/bush_mirrored" }
+        ]
+    }
+}

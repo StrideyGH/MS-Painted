@@ -1,4 +1,5 @@
 {
+	"ambientocclusion": false,
     "textures": {
         "particle": "block/cake_side",
         "bottom": "block/cake_bottom",

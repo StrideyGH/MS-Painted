@@ -1,0 +1,6 @@
+{
+	"parent": "item/chest_inventory",
+	"textures": {
+		"texture": "item/trapped_chest_inventory"
+	}
+}

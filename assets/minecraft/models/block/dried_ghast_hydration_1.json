@@ -2,7 +2,7 @@
 	"credit": "Created by Stridey",
 	"parent": "block/dried_ghast_hydration_0",
 	"textures": {
-		"particle": "block/dead_bubble_coral_block",
-		"texture": "block/dried_ghast_hydration_1"
+		"texture": "block/dried_ghast_hydration_1",
+		"particle": "block/dried_ghast_hydration_1_2_break"
 	}
 }

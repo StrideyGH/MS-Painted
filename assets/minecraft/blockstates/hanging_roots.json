@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+	{ "model": "minecraft:block/hanging_roots" },
+	{ "model": "minecraft:block/hanging_roots_mirrored" }
+	]
+  }
+}

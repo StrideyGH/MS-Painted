@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+	{ "model": "minecraft:block/poppy" },
+	{ "model": "minecraft:block/poppy_mirrored" }
+	]
+  }
+}

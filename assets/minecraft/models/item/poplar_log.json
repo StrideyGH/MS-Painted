@@ -1,0 +1,7 @@
+{
+	"parent": "item/template_log",
+	"textures": {
+		"top": "block/poplar_log_top",
+		"side": "block/poplar_log"
+	}
+}

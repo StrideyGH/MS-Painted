@@ -1,1 +1,22 @@
-{"variants":{"type=bottom":{"model":"block/prismarine_slab"},"type=top":{"model":"block/prismarine_slab_top"},"type=double":{"model":"block/prismarine_slab_double"}}}
+{
+  "variants": {
+    "type=bottom": [
+		{ "model": "block/prismarine_slab" },
+		{ "model": "block/prismarine_slab", "y": 90 },
+		{ "model": "block/prismarine_slab", "y": 180 },
+		{ "model": "block/prismarine_slab", "y": 270 }
+    ],
+    "type=top": [
+		{ "model": "block/prismarine_slab_top" },
+		{ "model": "block/prismarine_slab_top", "y": 90 },
+		{ "model": "block/prismarine_slab_top", "y": 180 },
+		{ "model": "block/prismarine_slab_top", "y": 270 }
+    ],
+    "type=double": [
+		{ "model": "block/prismarine" },
+		{ "model": "block/prismarine", "y": 90 },
+		{ "model": "block/prismarine", "y": 180 },
+		{ "model": "block/prismarine", "y": 270 }
+    ]
+  }
+}

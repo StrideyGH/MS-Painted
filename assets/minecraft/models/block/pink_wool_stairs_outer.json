@@ -1,0 +1,9 @@
+{
+	"parent": "block/outer_stairs_bordered",
+	"textures": {
+		"stairs_side": "block/pink_wool_stairs_side",
+		"full_block": "block/pink_wool",
+		"quarters": "block/pink_wool_quarters",
+		"slab_side": "block/pink_wool_slab_side"
+	}
+}

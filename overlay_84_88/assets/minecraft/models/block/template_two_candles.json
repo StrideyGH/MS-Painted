@@ -1,0 +1,50 @@
+{
+	"credit": "Created by Stridey",
+	"ambientocclusion": false,
+	"textures": {
+		"all": "#all",
+		"particle": "#all"
+	},
+	"elements": [
+		{
+			"from": [10, 0, 4.8],
+			"to": [10, 10, 9.2],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [10, 8, 7], "rescale": true},
+			"faces": {
+				"east": {"uv": [5.5, 6, 10.5, 16], "texture": "#all"},
+				"west": {"uv": [5.5, 6, 10.5, 16], "texture": "#all"}
+			}
+		},
+		{
+			"from": [10, 0, 4.8],
+			"to": [10, 10, 9.2],
+			"shade": false,
+			"rotation": {"x": 0, "y": 135, "z": 0, "origin": [10, 5, 7], "rescale": true},
+			"faces": {
+				"east": {"uv": [5.5, 6, 10.5, 16], "texture": "#all"},
+				"west": {"uv": [5.5, 6, 10.5, 16], "texture": "#all"}
+			}
+		},
+		{
+			"from": [6, 0, 5.8],
+			"to": [6, 9, 10.2],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [6, 7, 8], "rescale": true},
+			"faces": {
+				"east": {"uv": [5.5, 6, 10.5, 15], "texture": "#all"},
+				"west": {"uv": [5.5, 6, 10.5, 15], "texture": "#all"}
+			}
+		},
+		{
+			"from": [6, 0, 5.8],
+			"to": [6, 9, 10.2],
+			"shade": false,
+			"rotation": {"x": 0, "y": 135, "z": 0, "origin": [6, 4, 8], "rescale": true},
+			"faces": {
+				"east": {"uv": [5.5, 6, 10.5, 15], "texture": "#all"},
+				"west": {"uv": [5.5, 6, 10.5, 15], "texture": "#all"}
+			}
+		}
+	]
+}

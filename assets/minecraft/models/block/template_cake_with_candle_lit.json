@@ -1,0 +1,9 @@
+{
+	"credit": "Created by Stridey",
+	"parent": "block/template_cake_with_candle",
+	"textures": {
+		"candle": "#candle",
+		"top": "block/cake_top_candle_lit",
+		"side": "block/cake_side_candle_lit"
+	}
+}

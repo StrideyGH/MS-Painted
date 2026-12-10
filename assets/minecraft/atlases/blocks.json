@@ -14,6 +14,11 @@
             "type": "directory",
             "source": "entity/bed",
             "prefix": "entity/bed/"
+        },
+		{
+            "type": "directory",
+            "source": "entity/cushion",
+            "prefix": "entity/cushion/"
         }
     ]
 }

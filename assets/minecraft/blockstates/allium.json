@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+	{ "model": "minecraft:block/allium" },
+	{ "model": "minecraft:block/allium_mirrored" }
+	]
+  }
+}

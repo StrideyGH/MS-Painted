@@ -1,41 +1,46 @@
 	
-	MS Painted for 26.1 - 26.2 (v2.47)
+	MS Painted for 26.1 - 26.4 (v2.50)
 	
 BLOCKS
 ---
-~ recoloured and tweaked granite
-~ retextured chiseled nether bricks
-~ retextured blackstone quarters
-~ retextured deepslate tile quarters
-~ fixed purpur and quartz pillars in 26.2 pre1
-+ added cracked deepslate tiles random rotations
-+ added shifting texture to cake when eaten
-~ updated beetroots stage 0 to match all other crops
-~ tweaked stone
-~ tweaked deepslate side
-~ tweaked quartz bricks
-~ tweaked scaffolding top
-~ tweaked cut sandstone and cut red sandstone
-~ tweaked coarse dirt
-~ tweaked grass block top grayscale
-~ tweaked podzol top grayscale
++ textured icicle
++ textured ice crystal
++ textured snow bricks
++ textured packed ice bricks
++ textured chiseled packed ice
++ added emissive properties to crimson and warped stems
++ added bush ctm colourmaps for supported worldgen mods/datapacks (OptiFine/Continuity - Terralith, Hybrid Beta, Blue Grove, Blooming Biosphere)
+~ retextured packed ice
+~ retextured poplar leaves
+~ retextured iron door
+~ tweaked grass block side
+~ recoloured melon
+~ fixed anvils
+~ fixed lit smoker front top
+~ fixed ladder shading
+~ fixed sea pickle tail shading and added emissives
+~ fixed cactus flower shading
 
 ITEMS
 ---
-+ textured endboss painting
-+ textured fern painting
-~ tweaked shulker shell
+~ retextured iron door
+~ repositioned music discs in shelves (insprired by https://modrinth.com/resourcepack/hidyksrealm)
+~ repositioned shears in third person
+~ recoloured glowstone dust
+- removed bush item texture
 
 ENTITIES
 ---
-+ textured small sulphur cube
-+ textured endboss painting
-+ textured fern painting
++ textured baby piglin and baby zombified piglin
++ added new zombie variants based on the rest of the default skins
++ added dripstone caves creeper (optifine/entity texture features)
+~ fixed mangrove swamp creeper's emissive eyes (optifine/entity texture features)
 
 OTHER
 ---
-+ added Axiom support
-+ textured send friend request button
-~ tweaked gyser particles
-~ tweaked curly border and small stripes shield banner patterns
-~ retextured world error/warning exclamation mark icons
+~ retextured menu screen panorama
++ added unique panoramas for previous versions
+~ retextured friends icon
+~ retextured friends presence icon
+~ retextured friends sort icons
+~ updated friends tabs

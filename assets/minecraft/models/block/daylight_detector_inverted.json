@@ -19,11 +19,5 @@
 				"down": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#side", "cullface": "down"}
 			}
 		}
-	],
-	"display": {
-		"gui": {
-			"rotation": [90, 0, 0],
-			"scale": [0.75, 0.75, 0.75]
-		}
-	}
+	]
 }

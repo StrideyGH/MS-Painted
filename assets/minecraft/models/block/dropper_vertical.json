@@ -1,0 +1,6 @@
+{
+  "parent": "block/dispenser_vertical",
+  "textures": {
+    "top": "block/dropper_front_vertical"
+  }
+}

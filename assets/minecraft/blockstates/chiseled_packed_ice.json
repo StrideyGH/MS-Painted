@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+	{ "model": "minecraft:block/chiseled_packed_ice" },
+	{ "model": "minecraft:block/chiseled_packed_ice", "y": 180, "x": 180 }
+	]
+  }
+}

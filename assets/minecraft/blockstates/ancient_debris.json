@@ -1,0 +1,10 @@
+{
+	"variants": {
+        "": [
+      { "model": "minecraft:block/ancient_debris" },
+      { "model": "minecraft:block/ancient_debris", "y": 90 },
+      { "model": "minecraft:block/ancient_debris", "y": 180 },
+      { "model": "minecraft:block/ancient_debris", "y": 270 }
+        ]
+    }
+}

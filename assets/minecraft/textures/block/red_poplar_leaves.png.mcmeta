@@ -1,0 +1,8 @@
+{
+  "animation": {
+	  "frametime": 6
+  },
+  "texture": {
+      "mipmap_strategy": "dark_cutout"
+  }
+}

@@ -10,7 +10,7 @@
 			"name": "chain",
 			"from": [4, 9, 8],
 			"to": [12, 12, 8],
-			"shade": false,
+            "shade_direction_override": "up",
 			"rotation": {"angle": 45, "axis": "y", "origin": [8, 4, 8]},
 			"faces": {
 				"north": {"uv": [0, 3.625, 8.375, 6.25], "texture": "#chain"},
@@ -21,7 +21,7 @@
 			"name": "chain",
 			"from": [4, 9, 8],
 			"to": [12, 12, 8],
-			"shade": false,
+            "shade_direction_override": "up",
 			"rotation": {"angle": -45, "axis": "y", "origin": [8, 10.5, 8]},
 			"faces": {
 				"north": {"uv": [0, 3.625, 8.375, 6.25], "texture": "#chain"},

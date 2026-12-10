@@ -4,8 +4,8 @@
 	"textures": {
 		"pivot": "block/grindstone_pivot",
 		"round": "block/grindstone_round",
-		"particle": "block/grindstone_side",
-		"side": "block/grindstone_side"
+		"side": "block/grindstone_side",
+		"particle": "block/smooth_stone"
 	},
 	"elements": [
 		{

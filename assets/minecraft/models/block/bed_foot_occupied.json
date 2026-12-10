@@ -1,6 +1,6 @@
 {
 	"credit": "Created by Stridey",
-	"ambientocclusion": false,
+	"ambientocclusion": true,
 	"textures": {
 		"end": "#end",
 		"side": "#side",

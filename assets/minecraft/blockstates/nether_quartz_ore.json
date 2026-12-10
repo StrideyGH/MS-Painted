@@ -1,0 +1,8 @@
+{
+	"variants": {
+		"": [
+			{ "model": "block/nether_quartz_ore" },
+			{ "model": "block/nether_quartz_ore", "x": 180, "y": 180 }
+		]
+	}
+}

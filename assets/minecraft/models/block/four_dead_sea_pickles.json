@@ -1,0 +1,6 @@
+{
+	"parent": "block/four_sea_pickles",
+	"textures": {
+		"all": "block/dead_sea_pickle"
+	}
+}

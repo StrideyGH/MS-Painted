@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/snow_block"
+      },
+      {
+        "model": "minecraft:block/snow_block_mirrored"
+      },
+      {
+        "model": "minecraft:block/snow_block",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/snow_block_mirrored",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/snow_block_flipped"
+      },
+      {
+        "model": "minecraft:block/snow_block_mirrored_flipped"
+      },
+      {
+        "model": "minecraft:block/snow_block_flipped",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/snow_block_mirrored_flipped",
+        "y": 180
+      }
+    ]
+  }
+}

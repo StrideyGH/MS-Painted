@@ -1,0 +1,7 @@
+{
+	"parent": "block/template_cushion_inventory",
+	"textures": {
+		"texture": "entity/cushion/yellow_cushion",
+		"particle": "block/yellow_wool"
+	}
+}

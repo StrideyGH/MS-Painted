@@ -1,0 +1,39 @@
+{
+	"credit": "Created by Stridey",
+	"parent": "block/block",
+	"textures": {
+		"side": "block/crimson_stem",
+		"side_emissive": "block/crimson_stem_emissive",
+		"top": "block/crimson_stem_top",
+		"top_emissive": "block/crimson_stem_top_emissive",
+		"particle": "block/crimson_stem_break"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#side"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#side"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#side"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#side"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#top"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#top"}
+			}
+		},
+		{
+			"name": "emissive",
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"light_emission": 15,
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#side_emissive"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#side_emissive"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#side_emissive"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#side_emissive"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#top_emissive"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#top_emissive"}
+			}
+		}
+	]
+}

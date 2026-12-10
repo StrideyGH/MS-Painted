@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "minecraft:item/waxed_oxidized_copper"
+    "all": "minecraft:item/waxed_oxidized_copper_inventory"
   }
 }

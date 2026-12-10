@@ -1,0 +1,7 @@
+{
+	"parent": "block/template_cushion_inventory",
+	"textures": {
+		"texture": "entity/cushion/magenta_cushion",
+		"particle": "block/magenta_wool"
+	}
+}

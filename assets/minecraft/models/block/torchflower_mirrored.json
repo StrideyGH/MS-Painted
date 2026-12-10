@@ -1,0 +1,7 @@
+{
+	"parent": "block/cross_emissive_mirrored",
+	"textures": {
+		"cross": "block/torchflower",
+		"cross_emissive": "block/torchflower_emissive"
+	}
+}

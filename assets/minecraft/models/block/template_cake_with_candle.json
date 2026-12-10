@@ -1,11 +1,12 @@
 {
 	"credit": "Created by Stridey",
+	"ambientocclusion": false,
 	"textures": {
 		"candle": "#candle",
 		"bottom": "block/cake_bottom",
 		"top": "block/cake_top_candle",
-		"particle": "block/cake_side",
-		"side": "block/cake_side"
+		"side": "block/cake_side_candle",
+		"particle": "#side"
 	},
 	"elements": [
 		{
@@ -21,33 +22,23 @@
 			}
 		},
 		{
-			"from": [7, 8, 7],
-			"to": [9, 14, 9],
+			"from": [8, 6, 6.3],
+			"to": [8, 16, 9.7],
+			"shade_direction_override": "up",
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 14, 8], "rescale": true},
 			"faces": {
-				"north": {"uv": [0, 8, 2, 14], "texture": "#candle"},
-				"east": {"uv": [0, 8, 2, 14], "texture": "#candle"},
-				"south": {"uv": [0, 8, 2, 14], "texture": "#candle"},
-				"west": {"uv": [0, 8, 2, 14], "texture": "#candle"},
-				"up": {"uv": [0, 6, 2, 8], "texture": "#candle"},
-				"down": {"uv": [0, 14, 2, 16], "texture": "#candle", "cullface": "down"}
+				"east": {"uv": [5.5, 6, 10.5, 16], "texture": "#candle"},
+				"west": {"uv": [5.5, 6, 10.5, 16], "texture": "#candle"}
 			}
 		},
 		{
-			"from": [7.75, 14, 8],
-			"to": [8.25, 15, 8],
-			"rotation": {"angle": -45, "axis": "y", "origin": [8, 14, 8]},
+			"from": [8, 6, 6.3],
+			"to": [8, 16, 9.7],
+			"shade_direction_override": "up",
+			"rotation": {"x": 0, "y": 135, "z": 0, "origin": [8, 11, 8], "rescale": true},
 			"faces": {
-				"north": {"uv": [0, 5, 1, 6], "texture": "#candle"},
-				"south": {"uv": [0, 5, 1, 6], "texture": "#candle"}
-			}
-		},
-		{
-			"from": [7.75, 14, 8],
-			"to": [8.25, 15, 8],
-			"rotation": {"angle": 45, "axis": "y", "origin": [8, 14, 8]},
-			"faces": {
-				"north": {"uv": [0, 5, 1, 6], "texture": "#candle"},
-				"south": {"uv": [0, 5, 1, 6], "texture": "#candle"}
+				"east": {"uv": [5.5, 6, 10.5, 16], "texture": "#candle"},
+				"west": {"uv": [5.5, 6, 10.5, 16], "texture": "#candle"}
 			}
 		}
 	]

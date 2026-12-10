@@ -9,7 +9,7 @@
 		{
 			"from": [8, 0, 8],
 			"to": [8, 16, 16],
-			"shade": false,
+            "shade_direction_override": "up",
 			"faces": {
 				"east": {"uv": [0, 0, 8, 16], "texture": "#edge"},
 				"west": {"uv": [8, 0, 0, 16], "texture": "#edge"}

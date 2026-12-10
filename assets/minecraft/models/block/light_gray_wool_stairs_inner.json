@@ -1,0 +1,8 @@
+{
+	"parent": "block/inner_stairs_bordered",
+	"textures": {
+		"stairs_side": "block/light_gray_wool_stairs_side",
+		"full_block": "block/light_gray_wool",
+		"quarters": "block/light_gray_wool_quarters"
+	}
+}

@@ -1,1 +1,22 @@
-{"variants":{"type=bottom":{"model":"block/granite_slab"},"type=top":{"model":"block/granite_slab_top"},"type=double":{"model":"block/granite_slab_double"}}}
+{
+  "variants": {
+    "type=bottom": [
+		{ "model": "block/granite_slab" },
+		{ "model": "block/granite_slab", "y": 90 },
+		{ "model": "block/granite_slab", "y": 180 },
+		{ "model": "block/granite_slab", "y": 270 }
+    ],
+    "type=top": [
+		{ "model": "block/granite_slab_top" },
+		{ "model": "block/granite_slab_top", "y": 90 },
+		{ "model": "block/granite_slab_top", "y": 180 },
+		{ "model": "block/granite_slab_top", "y": 270 }
+    ],
+    "type=double": [
+		{ "model": "block/granite_slab_double" },
+		{ "model": "block/granite_slab_double", "y": 90 },
+		{ "model": "block/granite_slab_double", "y": 180 },
+		{ "model": "block/granite_slab_double", "y": 270 }
+    ]
+  }
+}

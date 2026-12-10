@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "type=bottom": [
+		{ "model": "block/purpur_slab" },
+		{ "model": "block/purpur_slab", "y": 90 },
+		{ "model": "block/purpur_slab", "y": 180 },
+		{ "model": "block/purpur_slab", "y": 270 }
+    ],
+    "type=top": [
+		{ "model": "block/purpur_slab_top" },
+		{ "model": "block/purpur_slab_top", "y": 90 },
+		{ "model": "block/purpur_slab_top", "y": 180 },
+		{ "model": "block/purpur_slab_top", "y": 270 }
+    ],
+    "type=double": [
+		{ "model": "block/purpur_block" },
+		{ "model": "block/purpur_block", "y": 90 },
+		{ "model": "block/purpur_block", "y": 180 },
+		{ "model": "block/purpur_block", "y": 270 }
+    ]
+  }
+}

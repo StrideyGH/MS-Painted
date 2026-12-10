@@ -1,0 +1,9 @@
+{
+	"parent": "block/inner_stairs_bordered",
+	"textures": {
+		"particle": "block/polished_calcite_stairs_side",
+		"stairs_side": "block/polished_calcite_stairs_side",
+		"full_block": "block/polished_calcite",
+		"quarters": "block/polished_calcite_quarters"
+	}
+}

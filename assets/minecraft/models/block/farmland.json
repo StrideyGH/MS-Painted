@@ -1,5 +1,6 @@
 {
 	"credit": "Created by Stridey",
+	"parent": "block/block",
 	"textures": {
 		"top": "block/farmland",
 		"side_n": "block/farmland_side1",

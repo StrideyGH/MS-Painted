@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "block/furnace_bottom",
+    "side": "block/dispenser_side_vertical",
+    "top": "block/dispenser_front_vertical",
+    "particle": "block/dispenser_front_vertical"
+  }
+}

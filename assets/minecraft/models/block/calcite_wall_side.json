@@ -1,0 +1,8 @@
+{
+	"parent": "block/template_wall_side",
+	"textures": {
+		"top": "block/calcite_quarters",
+		"side": "block/calcite",
+		"side_front": "block/calcite_quarters"
+	}
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+	{ "model": "minecraft:block/closed_eyeblossom" },
+	{ "model": "minecraft:block/closed_eyeblossom_mirrored" }
+	]
+  }
+}

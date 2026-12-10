@@ -1,0 +1,10 @@
+{
+	"parent": "block/crimson_stem",
+	"textures": {
+		"side": "block/warped_stem",
+		"side_emissive": "block/warped_stem_emissive",
+		"top": "block/warped_stem_top",
+		"top_emissive": "block/warped_stem_top_emissive",
+		"particle": "block/warped_stem_break"
+	}
+}

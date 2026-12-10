@@ -1,15 +1,55 @@
 ﻿{
   "pack": {
     "min_format": 84,
-    "max_format": 88,
+    "max_format": 104,
     "description": "\u00a7eMS Painted\n\u00a77By Stridey"
   },
 	"overlays": {
 		"entries": [
 			{
+				"min_format": 89,
+				"max_format": 100,
+				"directory": "panorama_temp"
+			},
+			{
+				"min_format": 84,
+				"max_format": 100,
+				"directory": "item_sprites"
+			},
+			{
 				"min_format": 84,
 				"max_format": 84,
 				"directory": "overlay_84"
+			},
+			{
+				"min_format": 84,
+				"max_format": 88,
+				"directory": "overlay_84_88"
+			},
+			{
+				"min_format": 88,
+				"max_format": 91,
+				"directory": "eg_blockoutline"
+			},
+			{
+				"min_format": 84,
+				"max_format": 94,
+				"directory": "overlay_94"
+			},
+			{
+				"min_format": 84,
+				"max_format": 84,
+				"directory": "panorama_26.1"
+			},
+			{
+				"min_format": 88,
+				"max_format": 88,
+				"directory": "panorama_26.2"
+			},
+			{
+				"min_format": 97.1,
+				"max_format": 97.1,
+				"directory": "panorama_26.3"
 			}
 		]
 	}

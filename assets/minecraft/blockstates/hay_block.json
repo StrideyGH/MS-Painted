@@ -1,0 +1,26 @@
+{
+  "variants": {
+    "axis=x": [
+		{ "model": "block/hay_block" },
+		{ "model": "block/hay_block", "y": 90 },
+		{ "model": "block/hay_block", "y": 180 },
+		{ "model": "block/hay_block", "y": 270 },
+		{ "model": "block/hay_block_mirrored" },
+		{ "model": "block/hay_block_mirrored", "y": 90 },
+		{ "model": "block/hay_block_mirrored", "y": 180 },
+		{ "model": "block/hay_block_mirrored", "y": 270 }
+	],
+    "axis=y": [
+		{ "model": "block/hay_block" },
+		{ "model": "block/hay_block_mirrored" },
+		{ "model": "block/hay_block", "x": 180 },
+		{ "model": "block/hay_block_mirrored", "x": 180 }
+	],
+    "axis=z": [
+		{ "model": "block/hay_block", "x": 90 },
+		{ "model": "block/hay_block_mirrored", "x": 90 },
+		{ "model": "block/hay_block", "x": 270 },
+		{ "model": "block/hay_block_mirrored", "x": 270 }
+	]
+  }
+}

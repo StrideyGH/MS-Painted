@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+      { "model": "block/sulfur_bricks" },
+      { "model": "block/sulfur_bricks_mirrored" }
+    ]
+  }
+}

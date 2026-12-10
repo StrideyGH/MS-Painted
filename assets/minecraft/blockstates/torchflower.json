@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+	{ "model": "minecraft:block/torchflower" },
+	{ "model": "minecraft:block/torchflower_mirrored" }
+	]
+  }
+}

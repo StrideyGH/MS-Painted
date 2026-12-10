@@ -1,0 +1,46 @@
+{
+	"credit": "Created by Stridey",
+	"textures": {
+		"bottom": "block/end_portal_frame_bottom2",
+		"top": "block/end_portal_frame_top2",
+		"side": "block/end_portal_frame_side2",
+		"eye": "block/end_portal_frame_eye",
+		"particle": "block/end_portal_frame_side"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 13, 16],
+			"faces": {
+				"north": {"uv": [0, 3, 16, 16], "texture": "#side", "cullface": "north"},
+				"east": {"uv": [0, 3, 16, 16], "texture": "#side", "cullface": "east"},
+				"south": {"uv": [0, 3, 16, 16], "texture": "#side", "cullface": "south"},
+				"west": {"uv": [0, 3, 16, 16], "texture": "#side", "cullface": "west"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#top"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [4.75, 13, 4.75],
+			"to": [11.5, 16, 11.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.125, 14.5, 8.125]},
+			"faces": {
+				"north": {"uv": [4, 0, 12, 3], "texture": "#eye"},
+				"east": {"uv": [4, 0, 12, 3], "texture": "#eye"},
+				"south": {"uv": [4, 0, 12, 3], "texture": "#eye"},
+				"west": {"uv": [4, 0, 12, 3], "texture": "#eye"},
+				"up": {"uv": [0, 0, 1, 1], "texture": "#eye", "cullface": "up"}
+			}
+		},
+		{
+			"name": "eye",
+			"light_emission": 15,
+			"from": [4.75, 16.025, 4.75],
+			"to": [11.5, 16.025, 11.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.125, 14.525, 8.125]},
+			"faces": {
+				"up": {"uv": [4, 4, 12, 12], "texture": "#eye", "cullface": "up"}
+			}
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "type=bottom": [
+		{ "model": "block/diorite_slab" },
+		{ "model": "block/diorite_slab", "y": 180 }
+    ],
+    "type=top": [
+		{ "model": "block/diorite_slab_top" },
+		{ "model": "block/diorite_slab_top", "y": 180 }
+    ],
+    "type=double": [
+		{ "model": "block/diorite_slab_double" },
+		{ "model": "block/diorite_slab_double", "y": 180 }
+    ]
+  }
+}
